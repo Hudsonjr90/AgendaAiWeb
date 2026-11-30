@@ -155,6 +155,8 @@ export interface RegisterResponse {
     id: string
     firstName: string
     lastName: string
+    phone?: string
+    cpf?: string
     email: string
   }
 
