@@ -692,7 +692,7 @@
                   class="full-width"
                   label="Contratar plano"
                   :to="{
-                    path: '/checkout/start',
+                    path: '/auth/register',
                     query: {
                       plan: plan.code,
                       billingCycle: selectedBillingCycle,
@@ -776,7 +776,7 @@
                   class="full-width"
                   label="Contratar plano"
                   :to="{
-                    path: '/checkout/start',
+                    path: '/auth/register',
                     query: {
                       plan: plan.code,
                       billingCycle: selectedBillingCycle,
